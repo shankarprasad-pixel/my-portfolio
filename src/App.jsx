@@ -213,13 +213,13 @@ function App() {
     </a>
 
     <a
-      href="https://www.linkedin.com/in/shankar-prasad-a0068032b/"
+      href="https://www.linkedin.com/in/shankar-prasad-dutta-a0068032b"
       target="_blank"
       rel="noopener noreferrer"
       className="btn secondary"
     >
       LinkedIn
-    </a>
+     </a>
 
   </div>
 </section>
